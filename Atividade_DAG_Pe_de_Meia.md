@@ -30,7 +30,7 @@ Tratamento: exposição ao programa, medida pela dose (famílias do Bolsa Famíl
 
 As faixas azul, verde e coral distinguem condições pré-tratamento, caminhos causais e seleção. Na figura revisada, o desfecho é a inscrição de concluintes. O contorno tracejado indica a hipótese de demanda local prévia pelo ENEM, que pode influenciar as inscrições e a escolha das sedes. As setas representam hipóteses do exercício.
 
-[Baixar em PNG](figuras/dag-inscricoes-faixas.png) · [Consultar a figura original](Atividade_DAG_Pe_de_Meia_DAG.png)
+[Baixar em PNG](figuras/dag-inscricoes-faixas.png) · [Consultar a figura original](figuras/dag-original.png)
 
 | Papel | Variável | Por que está nesse papel | Dado do projeto |
 | --- | --- | --- | --- |

@@ -25,16 +25,16 @@ No ENEM 2024, primeira edição com o Incentivo-Enem, o número de concluintes d
 
 ## Diagrama causal (DAG)
 
-![DAG do Pé-de-Meia e do ENEM com os confundidores, a dose, os mediadores, o desfecho e o colisor](figuras/dag-pe-de-meia.svg)
+![DAG do Pé-de-Meia e do ENEM com os confundidores, a dose, os mediadores, o desfecho e o colisor](figuras/dag-inscricoes-faixas.svg)
 
-[SVG editável](figuras/dag-pe-de-meia.svg) · [PNG em alta resolução](figuras/dag-pe-de-meia.png) · [Figura original da atividade](Atividade_DAG_Pe_de_Meia_DAG.png)
+[SVG editável](figuras/dag-inscricoes-faixas.svg) · [PNG em alta resolução](figuras/dag-inscricoes-faixas.png) · [Figura original da atividade](figuras/dag-original.png)
 
 O diagrama organiza as hipóteses causais, os confundidores, os mediadores e o colisor considerados no projeto:
 
 - **Confundidores:** renda da população, porte da região e localização regional.
 - **Covariáveis pré-tratamento:** nível e tendência do desfecho antes de 2024.
-- **Mediadores:** beneficiários efetivos, permanência e matrículas, composição dos inscritos e isenção da taxa de inscrição.
-- **Colisor:** ser município de aplicação do ENEM.
+- **Mediadores:** beneficiários efetivos, permanência, matrículas e isenção da taxa de inscrição.
+- **Colisor:** ser município de aplicação do ENEM, sob a hipótese de que porte e demanda local prévia influenciem a escolha das sedes.
 
 A [atividade completa](Atividade_DAG_Pe_de_Meia.md) apresenta as justificativas para controlar determinadas variáveis e evitar o condicionamento nos mediadores e no colisor.
 
@@ -43,7 +43,7 @@ A [atividade completa](Atividade_DAG_Pe_de_Meia.md) apresenta as justificativas 
 | Arquivo | Conteúdo |
 | --- | --- |
 | [Atividade_DAG_Pe_de_Meia.md](Atividade_DAG_Pe_de_Meia.md) | Texto extraído do documento original, organizado em Markdown |
-| [Atividade_DAG_Pe_de_Meia_DAG.png](Atividade_DAG_Pe_de_Meia_DAG.png) | Imagem original do diagrama causal |
+| [figuras/dag-original.png](figuras/dag-original.png) | Imagem original do diagrama causal |
 | [.gitignore](.gitignore) | Regras para arquivos de sistema e configurações locais |
 
 Este repositório reúne a documentação da atividade. Os dados e os scripts de estimação não estão incluídos aqui. O documento remete ao [repositório do artigo do grupo](https://github.com/pontealexandre/Artigo_Politicas_Publicas) para o pré-projeto e os dados processados.
