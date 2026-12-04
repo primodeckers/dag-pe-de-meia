@@ -4,6 +4,8 @@ Material acadêmico sobre o desenho causal da avaliação do **Programa Pé-de-M
 
 Atividade do módulo 1 da disciplina **Avaliação de Políticas Públicas com Dados**, do **Mestrado Profissional em Administração Pública do IDP**, em 2026.
 
+**[Abrir o PDF final do exercício](entrega/Atividade_Modulo_1_DAG_Pe_de_Meia.pdf)**
+
 ## Pergunta de pesquisa
 
 No ENEM 2024, primeira edição com o Incentivo-Enem, o número de concluintes do ensino médio inscritos cresceu mais nas regiões mais expostas ao Pé-de-Meia do que o número de inscritos não elegíveis (egressos) das mesmas regiões?
@@ -42,7 +44,7 @@ A [atividade completa](Atividade_DAG_Pe_de_Meia.md) apresenta as justificativas 
 | --- | --- |
 | [Atividade_DAG_Pe_de_Meia.md](Atividade_DAG_Pe_de_Meia.md) | Texto extraído do documento original, organizado em Markdown |
 | [Atividade_DAG_Pe_de_Meia_DAG.png](Atividade_DAG_Pe_de_Meia_DAG.png) | Imagem original do diagrama causal |
-| [.gitignore](.gitignore) | Regras de exclusão de PDFs e arquivos locais |
+| [.gitignore](.gitignore) | Regras para arquivos de sistema e configurações locais |
 
 Este repositório reúne a documentação da atividade. Os dados e os scripts de estimação não estão incluídos aqui. O documento remete ao [repositório do artigo do grupo](https://github.com/pontealexandre/Artigo_Politicas_Publicas) para o pré-projeto e os dados processados.
 
@@ -61,7 +63,7 @@ git clone https://github.com/primodeckers/dag-pe-de-meia.git
 cd dag-pe-de-meia
 ```
 
-Não há instalação de dependências ou execução de código necessária para consultar o material. Os arquivos PDF permanecem apenas na cópia local e são ignorados pelo Git.
+Não há instalação de dependências ou execução de código necessária para consultar o material.
 
 ## Autoria
 

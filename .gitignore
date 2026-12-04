@@ -1,6 +1,3 @@
-# PDFs locais: não versionar em nenhuma pasta
-*.[pP][dD][fF]
-
 # Arquivos locais do sistema
 .DS_Store
 Thumbs.db
