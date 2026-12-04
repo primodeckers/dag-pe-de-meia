@@ -1,106 +1,106 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1050" viewBox="0 0 1440 1050" role="img" aria-labelledby="title desc"><title id="title">Pé-de-Meia e o ENEM</title><desc id="desc">Hipóteses do grupo em três vistas do mesmo DAG: caminhos da exposição até o desfecho, confundimento regional e seleção dos municípios de aplicação.</desc>
-<defs><marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4.8" markerHeight="4.8" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#147b70"/></marker></defs>
-<defs><marker id="b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4.8" markerHeight="4.8" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#58718a"/></marker></defs>
-<defs><marker id="r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4.8" markerHeight="4.8" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#a64731"/></marker></defs>
-<rect x="0" y="0" width="1440" height="1050" rx="0" fill="#f5f4ec" stroke="none"/>
-<rect x="0" y="0" width="1440" height="175" rx="0" fill="#0d3539" stroke="none"/>
-<text x="54" y="39" fill="#9ed5c5" font-family="Arial" font-size="13" font-weight="700" letter-spacing="1.5">IDP   /   AVALIAÇÃO DE POLÍTICAS PÚBLICAS</text>
-<text x="51" y="110" fill="#fffdf4" font-family="Georgia" font-size="62" font-weight="400" letter-spacing="0">Pé-de-Meia e o ENEM</text>
-<text x="55" y="148" fill="#c5dbd2" font-family="Arial" font-size="22" font-weight="400" letter-spacing="0">Hipóteses causais sobre a inscrição e a participação no exame de 2024</text>
-<path d="M1177 94 L1243 52 L1314 94 L1243 137 Z" fill="none" stroke="#599088" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M1177 94 H1314" fill="none" stroke="#599088" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M1243 52 V137" fill="none" stroke="#599088" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M1314 94 H1373" fill="none" stroke="#599088" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
-<circle cx="1177" cy="94" r="6" fill="#adddc4"/>
-<circle cx="1243" cy="52" r="6" fill="#adddc4"/>
-<circle cx="1314" cy="94" r="6" fill="#adddc4"/>
-<circle cx="1243" cy="137" r="6" fill="#adddc4"/>
-<circle cx="1373" cy="94" r="6" fill="#adddc4"/>
-<rect x="32" y="199" width="1376" height="365" rx="18" fill="#fffefa" stroke="#d6dfd7"/>
-<rect x="55" y="224" width="32" height="32" rx="8" fill="#147b70" stroke="none"/>
-<text x="65" y="248" fill="#ffffff" font-family="Arial" font-size="18" font-weight="700" letter-spacing="0">A</text>
-<text x="102" y="249" fill="#0d3539" font-family="Arial" font-size="28" font-weight="600" letter-spacing="0">Caminhos do programa</text>
-<text x="1107" y="246" fill="#147b70" font-family="Arial" font-size="13" font-weight="700" letter-spacing="1.5">EFEITO TOTAL DA EXPOSIÇÃO</text>
-<path d="M431 385 C477 385 472 335 526 335" fill="none" stroke="#147b70" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#g)"/>
-<path d="M431 409 C477 409 468 449 526 449" fill="none" stroke="#147b70" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#g)"/>
-<path d="M918 335 C970 335 962 384 1015 384" fill="none" stroke="#147b70" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#g)"/>
-<path d="M918 449 C974 449 968 409 1015 409" fill="none" stroke="#147b70" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#g)"/>
-<path d="M237 466 V504 Q237 523 256 523 H1182 Q1200 523 1200 504 V467" fill="none" stroke="#147b70" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#g)"/>
-<rect x="567" y="507" width="305" height="28" rx="0" fill="#fffefa" stroke="none"/>
-<text x="597" y="528" fill="#147b70" font-family="Arial" font-size="19" font-weight="600" letter-spacing="0">Caminho direto no modelo</text>
-<g id="dose">
-<rect x="64" y="330" width="367" height="136" rx="12" fill="#0d3539" stroke="none"/>
-<text x="84" y="357" fill="#bde5d6" font-family="Arial" font-size="13" font-weight="700" letter-spacing="1.5">TRATAMENTO</text>
-<text x="84" y="391" fill="#ffffff" font-family="Arial" font-size="25" font-weight="600" letter-spacing="0">Exposição ao Pé-de-Meia</text>
-<text x="84" y="418" fill="#e0f2e9" font-family="Arial" font-size="17" font-weight="400" letter-spacing="0">Famílias no Bolsa Família (dez/2023)</text>
-<text x="84" y="439" fill="#e0f2e9" font-family="Arial" font-size="17" font-weight="400" letter-spacing="0">÷ domicílios do Censo 2022</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1010" viewBox="0 0 1600 1010" role="img" aria-labelledby="titulo descricao"><title id="titulo">Pé-de-Meia e participação no ENEM</title><desc id="descricao">Grafo causal único com nove nós e dezessete setas. Porte, renda e região apontam para a exposição, a tendência prévia e o desfecho. A tendência prévia aponta para o desfecho. A exposição aponta para o desfecho diretamente e por dois mediadores. Porte e desfecho apontam para o município de aplicação.</desc>
+<defs><marker id="p-previa" markerUnits="userSpaceOnUse" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="11" markerHeight="11" orient="auto"><path d="M1 1 L11 6 L1 11 Z" fill="#728896"/></marker></defs>
+<defs><marker id="p-programa" markerUnits="userSpaceOnUse" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="11" markerHeight="11" orient="auto"><path d="M1 1 L11 6 L1 11 Z" fill="#177e87"/></marker></defs>
+<defs><marker id="p-selecao" markerUnits="userSpaceOnUse" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="11" markerHeight="11" orient="auto"><path d="M1 1 L11 6 L1 11 Z" fill="#bd534b"/></marker></defs>
+<rect x="0" y="0" width="1600" height="1010" rx="0" fill="#f8fafb" stroke="none" stroke-width="1.5"/>
+<text x="58" y="48" font-family="Arial, sans-serif" font-size="15" font-weight="700" letter-spacing="2.2" fill="#177e87">MODELO CAUSAL</text>
+<text x="56" y="92" font-family="Arial, sans-serif" font-size="40" font-weight="700" letter-spacing="0" fill="#193449">Pé-de-Meia e participação no ENEM</text>
+<path d="M58 111 L1542 111" stroke="#d7e1e5" stroke-width="1"/>
+<text x="58" y="143" font-family="Arial, sans-serif" font-size="14" font-weight="700" letter-spacing="1.4" fill="#586f7d">CONDIÇÕES PRÉ-TRATAMENTO</text>
+<text x="58" y="414" font-family="Arial, sans-serif" font-size="14" font-weight="700" letter-spacing="1.4" fill="#586f7d">CAMINHOS CAUSAIS</text>
+<text x="58" y="803" font-family="Arial, sans-serif" font-size="14" font-weight="700" letter-spacing="1.4" fill="#586f7d">SELEÇÃO</text>
+<path d="M58 384 L1542 384" stroke="#d7e1e5" stroke-width="1"/>
+<path d="M58 774 L1542 774" stroke="#d7e1e5" stroke-width="1"/>
+<g data-from="porte" data-to="enem"><path d="M260 216 V159 H1541 V493 H1505" fill="none" stroke="#f8fafb" stroke-width="6" stroke-linejoin="round"/><path d="M260 216 V159 H1541 V493 H1505" fill="none" stroke="#728896" stroke-width="2" stroke-linejoin="round" marker-end="url(#p-previa)"/></g>
+<g data-from="renda" data-to="enem"><path d="M639 216 V172 H1557 V534 H1505" fill="none" stroke="#f8fafb" stroke-width="6" stroke-linejoin="round"/><path d="M639 216 V172 H1557 V534 H1505" fill="none" stroke="#728896" stroke-width="2" stroke-linejoin="round" marker-end="url(#p-previa)"/></g>
+<g data-from="regiao" data-to="enem"><path d="M1019 216 V185 H1573 V575 H1505" fill="none" stroke="#f8fafb" stroke-width="6" stroke-linejoin="round"/><path d="M1019 216 V185 H1573 V575 H1505" fill="none" stroke="#728896" stroke-width="2" stroke-linejoin="round" marker-end="url(#p-previa)"/></g>
+<g data-from="porte" data-to="previo"><path d="M407 292 H455 V358 H1217 V319 H1229" fill="none" stroke="#f8fafb" stroke-width="6" stroke-linejoin="round"/><path d="M407 292 H455 V358 H1217 V319 H1229" fill="none" stroke="#728896" stroke-width="2" stroke-linejoin="round" marker-end="url(#p-previa)"/></g>
+<g data-from="renda" data-to="previo"><path d="M785 290 H830 V342 H1203 V300 H1229" fill="none" stroke="#f8fafb" stroke-width="6" stroke-linejoin="round"/><path d="M785 290 H830 V342 H1203 V300 H1229" fill="none" stroke="#728896" stroke-width="2" stroke-linejoin="round" marker-end="url(#p-previa)"/></g>
+<g data-from="regiao" data-to="previo"><path d="M1164 272 H1229" fill="none" stroke="#f8fafb" stroke-width="6" stroke-linejoin="round"/><path d="M1164 272 H1229" fill="none" stroke="#728896" stroke-width="2" stroke-linejoin="round" marker-end="url(#p-previa)"/></g>
+<g data-from="porte" data-to="dose"><path d="M240 321 V444" fill="none" stroke="#f8fafb" stroke-width="6" stroke-linejoin="round"/><path d="M240 321 V444" fill="none" stroke="#728896" stroke-width="2" stroke-linejoin="round" marker-end="url(#p-previa)"/></g>
+<g data-from="renda" data-to="dose"><path d="M512 321 V405 H356 V444" fill="none" stroke="#f8fafb" stroke-width="6" stroke-linejoin="round"/><path d="M512 321 V405 H356 V444" fill="none" stroke="#728896" stroke-width="2" stroke-linejoin="round" marker-end="url(#p-previa)"/></g>
+<g data-from="regiao" data-to="dose"><path d="M890 321 V422 H441 V444" fill="none" stroke="#f8fafb" stroke-width="6" stroke-linejoin="round"/><path d="M890 321 V422 H441 V444" fill="none" stroke="#728896" stroke-width="2" stroke-linejoin="round" marker-end="url(#p-previa)"/></g>
+<g data-from="previo" data-to="enem"><path d="M1350 335 V452" fill="none" stroke="#f8fafb" stroke-width="6" stroke-linejoin="round"/><path d="M1350 335 V452" fill="none" stroke="#728896" stroke-width="2" stroke-linejoin="round" marker-end="url(#p-previa)"/></g>
+<g data-from="dose" data-to="escola"><path d="M509 491 H603" fill="none" stroke="#f8fafb" stroke-width="7.4" stroke-linejoin="round"/><path d="M509 491 H603" fill="none" stroke="#177e87" stroke-width="3.4" stroke-linejoin="round" marker-end="url(#p-programa)"/></g>
+<g data-from="dose" data-to="isencao"><path d="M509 562 H555 V652 H603" fill="none" stroke="#f8fafb" stroke-width="7.4" stroke-linejoin="round"/><path d="M509 562 H555 V652 H603" fill="none" stroke="#177e87" stroke-width="3.4" stroke-linejoin="round" marker-end="url(#p-programa)"/></g>
+<g data-from="escola" data-to="enem"><path d="M946 491 H1127" fill="none" stroke="#f8fafb" stroke-width="7.4" stroke-linejoin="round"/><path d="M946 491 H1127" fill="none" stroke="#177e87" stroke-width="3.4" stroke-linejoin="round" marker-end="url(#p-programa)"/></g>
+<g data-from="isencao" data-to="enem"><path d="M946 652 H1032 V553 H1127" fill="none" stroke="#f8fafb" stroke-width="7.4" stroke-linejoin="round"/><path d="M946 652 H1032 V553 H1127" fill="none" stroke="#177e87" stroke-width="3.4" stroke-linejoin="round" marker-end="url(#p-programa)"/></g>
+<g data-from="dose" data-to="enem"><path d="M381 597 V750 H1082 V584 H1127" fill="none" stroke="#f8fafb" stroke-width="7.4" stroke-linejoin="round"/><path d="M381 597 V750 H1082 V584 H1127" fill="none" stroke="#177e87" stroke-width="3.4" stroke-linejoin="round" marker-end="url(#p-programa)"/></g>
+<g data-from="porte" data-to="local"><path d="M116 264 H29 V878 H582" fill="none" stroke="#f8fafb" stroke-width="7.4" stroke-linejoin="round"/><path d="M116 264 H29 V878 H582" fill="none" stroke="#bd534b" stroke-width="3.4" stroke-linejoin="round" marker-end="url(#p-selecao)"/></g>
+<g data-from="enem" data-to="local"><path d="M1398 611 V878 H918" fill="none" stroke="#f8fafb" stroke-width="7.4" stroke-linejoin="round"/><path d="M1398 611 V878 H918" fill="none" stroke="#bd534b" stroke-width="3.4" stroke-linejoin="round" marker-end="url(#p-selecao)"/></g>
+<g id="no-porte">
+<rect x="116" y="216" width="291" height="105" rx="16" fill="#ffffff" stroke="#9eafb9" stroke-width="1.5"/>
+<rect x="135" y="234" width="4" height="13" rx="2" fill="#5c7281" stroke="none" stroke-width="1.5"/>
+<text x="146" y="246" font-family="Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="0.8" fill="#5c7281">CONFUNDIDOR</text>
+<text x="135" y="278" font-family="Arial, sans-serif" font-size="23" font-weight="700" letter-spacing="0" fill="#193449">Porte da região</text>
+<text x="135" y="303" font-family="Arial, sans-serif" font-size="18" font-weight="400" letter-spacing="0" fill="#3e5767">População e domicílios</text>
 </g>
-<g id="mediadores">
-<rect x="528" y="277" width="389" height="120" rx="12" fill="#e9f3eb" stroke="#ccdfd1"/>
-<text x="548" y="304" fill="#147b70" font-family="Arial" font-size="13" font-weight="700" letter-spacing="1.5">MEDIADORES</text>
-<text x="548" y="338" fill="#0d3539" font-family="Arial" font-size="25" font-weight="600" letter-spacing="0">Trajetória escolar e inscrição</text>
-<text x="548" y="365" fill="#456567" font-family="Arial" font-size="17" font-weight="400" letter-spacing="0">Beneficiários, permanência, matrículas</text>
-<text x="548" y="386" fill="#456567" font-family="Arial" font-size="17" font-weight="400" letter-spacing="0">e composição dos inscritos</text>
+<g id="no-renda">
+<rect x="494" y="216" width="291" height="105" rx="16" fill="#ffffff" stroke="#9eafb9" stroke-width="1.5"/>
+<rect x="513" y="234" width="4" height="13" rx="2" fill="#5c7281" stroke="none" stroke-width="1.5"/>
+<text x="524" y="246" font-family="Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="0.8" fill="#5c7281">CONFUNDIDOR</text>
+<text x="513" y="278" font-family="Arial, sans-serif" font-size="23" font-weight="700" letter-spacing="0" fill="#193449">Renda da população</text>
+<text x="513" y="303" font-family="Arial, sans-serif" font-size="18" font-weight="400" letter-spacing="0" fill="#3e5767">Estrutura socioeconômica</text>
 </g>
-<g id="isencao">
-<rect x="528" y="400" width="389" height="103" rx="12" fill="#e9f3eb" stroke="#ccdfd1"/>
-<text x="548" y="427" fill="#147b70" font-family="Arial" font-size="13" font-weight="700" letter-spacing="1.5">MEDIADOR</text>
-<text x="548" y="461" fill="#0d3539" font-family="Arial" font-size="25" font-weight="600" letter-spacing="0">Isenção da taxa do ENEM</text>
-<text x="548" y="488" fill="#456567" font-family="Arial" font-size="17" font-weight="400" letter-spacing="0">Mediante pedido do participante em 2024</text>
+<g id="no-regiao">
+<rect x="873" y="216" width="291" height="105" rx="16" fill="#ffffff" stroke="#9eafb9" stroke-width="1.5"/>
+<rect x="892" y="234" width="4" height="13" rx="2" fill="#5c7281" stroke="none" stroke-width="1.5"/>
+<text x="903" y="246" font-family="Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="0.8" fill="#5c7281">CONFUNDIDOR</text>
+<text x="892" y="278" font-family="Arial, sans-serif" font-size="23" font-weight="700" letter-spacing="0" fill="#193449">Região</text>
+<text x="892" y="303" font-family="Arial, sans-serif" font-size="18" font-weight="400" letter-spacing="0" fill="#3e5767">UF e macrorregião</text>
 </g>
-<g id="desfecho">
-<rect x="1017" y="330" width="360" height="136" rx="12" fill="#0d3539" stroke="none"/>
-<text x="1037" y="357" fill="#bde5d6" font-family="Arial" font-size="13" font-weight="700" letter-spacing="1.5">DESFECHO</text>
-<text x="1037" y="391" fill="#ffffff" font-family="Arial" font-size="25" font-weight="600" letter-spacing="0">Inscrição e participação</text>
-<text x="1037" y="418" fill="#e0f2e9" font-family="Arial" font-size="17" font-weight="400" letter-spacing="0">Inscritos concluintes (log), presença,</text>
-<text x="1037" y="439" fill="#e0f2e9" font-family="Arial" font-size="17" font-weight="400" letter-spacing="0">retenção e situação da redação.</text>
+<g id="no-previo">
+<rect x="1229" y="224" width="276" height="111" rx="16" fill="#eff3f5" stroke="#98aab5" stroke-width="1.5"/>
+<rect x="1248" y="242" width="4" height="13" rx="2" fill="#5b7282" stroke="none" stroke-width="1.5"/>
+<text x="1259" y="254" font-family="Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="0.8" fill="#5b7282">PROXY DOS CONFUNDIDORES</text>
+<text x="1248" y="286" font-family="Arial, sans-serif" font-size="21" font-weight="700" letter-spacing="0" fill="#193449">Nível e tendência de Y</text>
+<text x="1248" y="311" font-family="Arial, sans-serif" font-size="18" font-weight="400" letter-spacing="0" fill="#3e5767">Antes de 2024</text>
 </g>
-<rect x="32" y="580" width="847" height="385" rx="18" fill="#fffefa" stroke="#d6dfd7"/>
-<rect x="895" y="580" width="513" height="385" rx="18" fill="#fffefa" stroke="#d6dfd7"/>
-<rect x="56" y="602" width="32" height="32" rx="8" fill="#58718a" stroke="none"/>
-<text x="66" y="626" fill="#ffffff" font-family="Arial" font-size="18" font-weight="700" letter-spacing="0">B</text>
-<text x="103" y="627" fill="#0d3539" font-family="Arial" font-size="28" font-weight="600" letter-spacing="0">Contexto regional</text>
-<text x="57" y="664" fill="#456567" font-family="Arial" font-size="19" font-weight="400" letter-spacing="0">Cada uma das três características influencia os três destinos indicados.</text>
-<rect x="60" y="696" width="310" height="217" rx="12" fill="#eef2f4" stroke="#d5dee3"/>
-<text x="81" y="725" fill="#58718a" font-family="Arial" font-size="13" font-weight="700" letter-spacing="1.5">CONFUNDIDORES</text>
-<text x="81" y="754" fill="#0d3539" font-family="Arial" font-size="21" font-weight="600" letter-spacing="0">Renda da população</text>
-<text x="81" y="775" fill="#456567" font-family="Arial" font-size="16" font-weight="400" letter-spacing="0">Estrutura socioeconômica</text>
-<path d="M81 786 H349" fill="none" stroke="#d1dcdf" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="81" y="814" fill="#0d3539" font-family="Arial" font-size="21" font-weight="600" letter-spacing="0">Porte da região</text>
-<text x="81" y="835" fill="#456567" font-family="Arial" font-size="16" font-weight="400" letter-spacing="0">População e domicílios</text>
-<path d="M81 846 H349" fill="none" stroke="#d1dcdf" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="81" y="874" fill="#0d3539" font-family="Arial" font-size="21" font-weight="600" letter-spacing="0">Região</text>
-<text x="81" y="895" fill="#456567" font-family="Arial" font-size="16" font-weight="400" letter-spacing="0">UF e macrorregião</text>
-<path d="M370 801 H385 C419 801 416 722 461 722" fill="none" stroke="#58718a" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#b)"/>
-<path d="M370 801 H461" fill="none" stroke="#58718a" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#b)"/>
-<path d="M385 801 C419 801 416 885 461 885" fill="none" stroke="#58718a" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#b)"/>
-<rect x="462" y="696" width="345" height="58" rx="9" fill="#f4f6f5" stroke="#d1dcdf"/>
-<text x="478" y="716" fill="#58718a" font-family="Arial" font-size="13" font-weight="700" letter-spacing="1.5">TRATAMENTO</text>
-<text x="478" y="741" fill="#0d3539" font-family="Arial" font-size="20" font-weight="600" letter-spacing="0">Exposição ao Pé-de-Meia</text>
-<rect x="462" y="775" width="345" height="58" rx="9" fill="#f4f6f5" stroke="#d1dcdf"/>
-<text x="478" y="795" fill="#58718a" font-family="Arial" font-size="13" font-weight="700" letter-spacing="1.5">COVARIÁVEL PRÉ-2024</text>
-<text x="478" y="820" fill="#0d3539" font-family="Arial" font-size="20" font-weight="600" letter-spacing="0">Nível e tendência do desfecho</text>
-<rect x="462" y="859" width="345" height="58" rx="9" fill="#f4f6f5" stroke="#d1dcdf"/>
-<text x="478" y="879" fill="#58718a" font-family="Arial" font-size="13" font-weight="700" letter-spacing="1.5">DESFECHO</text>
-<text x="478" y="904" fill="#0d3539" font-family="Arial" font-size="20" font-weight="600" letter-spacing="0">Inscrição e participação</text>
-<path d="M647 833 V857" fill="none" stroke="#58718a" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#b)"/>
-<rect x="919" y="602" width="32" height="32" rx="8" fill="#a64731" stroke="none"/>
-<text x="929" y="626" fill="#ffffff" font-family="Arial" font-size="18" font-weight="700" letter-spacing="0">C</text>
-<text x="966" y="627" fill="#0d3539" font-family="Arial" font-size="28" font-weight="600" letter-spacing="0">Seleção dos municípios</text>
-<text x="920" y="664" fill="#456567" font-family="Arial" font-size="19" font-weight="400" letter-spacing="0">Dois caminhos chegam ao mesmo colisor.</text>
-<rect x="922" y="699" width="190" height="69" rx="10" fill="#f6f3ee" stroke="#e0d9d0"/>
-<text x="936" y="724" fill="#a64731" font-family="Arial" font-size="13" font-weight="700" letter-spacing="1.5">CONFUNDIDOR</text>
-<text x="936" y="750" fill="#0d3539" font-family="Arial" font-size="19" font-weight="600" letter-spacing="0">Porte da região</text>
-<rect x="1132" y="699" width="251" height="69" rx="10" fill="#f6f3ee" stroke="#e0d9d0"/>
-<text x="1146" y="724" fill="#a64731" font-family="Arial" font-size="13" font-weight="700" letter-spacing="1.5">DESFECHO</text>
-<text x="1146" y="750" fill="#0d3539" font-family="Arial" font-size="19" font-weight="600" letter-spacing="0">Inscrição e participação</text>
-<path d="M1017 768 V786 Q1017 798 1029 798 H1097 Q1109 798 1109 810 V822" fill="none" stroke="#a64731" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#r)"/>
-<path d="M1258 768 V786 Q1258 798 1246 798 H1201 Q1189 798 1189 810 V822" fill="none" stroke="#a64731" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#r)"/>
-<rect x="962" y="823" width="377" height="70" rx="10" fill="#fae8df" stroke="#e1bdaa"/>
-<text x="981" y="848" fill="#a64731" font-family="Arial" font-size="13" font-weight="700" letter-spacing="1.5">COLISOR</text>
-<text x="981" y="875" fill="#0d3539" font-family="Arial" font-size="21" font-weight="600" letter-spacing="0">Município de aplicação do ENEM</text>
-<text x="920" y="932" fill="#a64731" font-family="Arial" font-size="19" font-weight="600" letter-spacing="0">Ajustar pelo colisor pode introduzir viés.</text>
-<path d="M53 991 H1386" fill="none" stroke="#b6c7bd" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="54" y="1023" fill="#456567" font-family="Arial" font-size="18" font-weight="400" letter-spacing="0">As setas representam hipóteses do grupo. Variáveis repetidas nos painéis correspondem ao mesmo nó.</text>
-<text x="1230" y="1023" fill="#147b70" font-family="Arial" font-size="13" font-weight="700" letter-spacing="1.5">DAG   /   FIG. 01</text>
+<g id="no-dose">
+<rect x="123" y="444" width="386" height="153" rx="16" fill="#e2f3f1" stroke="#3a979a" stroke-width="1.5"/>
+<rect x="142" y="462" width="4" height="13" rx="2" fill="#156c73" stroke="none" stroke-width="1.5"/>
+<text x="153" y="474" font-family="Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="0.8" fill="#156c73">TRATAMENTO</text>
+<text x="142" y="506" font-family="Arial, sans-serif" font-size="22" font-weight="700" letter-spacing="0" fill="#193449">Exposição ao Pé-de-Meia (dose)</text>
+<text x="142" y="531" font-family="Arial, sans-serif" font-size="18" font-weight="400" letter-spacing="0" fill="#3e5767">Famílias no Bolsa Família em dez/2023</text>
+<text x="142" y="554" font-family="Arial, sans-serif" font-size="18" font-weight="400" letter-spacing="0" fill="#3e5767">÷ domicílios do Censo 2022</text>
+</g>
+<g id="no-escola">
+<rect x="603" y="429" width="343" height="141" rx="16" fill="#fff2df" stroke="#c59751" stroke-width="1.5"/>
+<rect x="622" y="447" width="4" height="13" rx="2" fill="#865719" stroke="none" stroke-width="1.5"/>
+<text x="633" y="459" font-family="Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="0.8" fill="#865719">MEDIADORES NÃO CONTROLADOS</text>
+<text x="622" y="491" font-family="Arial, sans-serif" font-size="23" font-weight="700" letter-spacing="0" fill="#193449">Beneficiários efetivos,</text>
+<text x="622" y="516" font-family="Arial, sans-serif" font-size="18" font-weight="400" letter-spacing="0" fill="#3e5767">permanência e matrículas,</text>
+<text x="622" y="539" font-family="Arial, sans-serif" font-size="18" font-weight="400" letter-spacing="0" fill="#3e5767">composição dos inscritos</text>
+</g>
+<g id="no-isencao">
+<rect x="603" y="590" width="343" height="141" rx="16" fill="#fff2df" stroke="#c59751" stroke-width="1.5"/>
+<rect x="622" y="608" width="4" height="13" rx="2" fill="#865719" stroke="none" stroke-width="1.5"/>
+<text x="633" y="620" font-family="Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="0.8" fill="#865719">MEDIADOR NÃO CONTROLADO</text>
+<text x="622" y="652" font-family="Arial, sans-serif" font-size="22" font-weight="700" letter-spacing="0" fill="#193449">Isenção da taxa de inscrição</text>
+<text x="622" y="677" font-family="Arial, sans-serif" font-size="18" font-weight="400" letter-spacing="0" fill="#3e5767">Participantes do Pé-de-Meia,</text>
+<text x="622" y="700" font-family="Arial, sans-serif" font-size="18" font-weight="400" letter-spacing="0" fill="#3e5767">mediante pedido em 2024</text>
+</g>
+<g id="no-enem">
+<rect x="1127" y="452" width="378" height="159" rx="16" fill="#eaf0fc" stroke="#748ac4" stroke-width="1.5"/>
+<rect x="1146" y="470" width="4" height="13" rx="2" fill="#49639f" stroke="none" stroke-width="1.5"/>
+<text x="1157" y="482" font-family="Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="0.8" fill="#49639f">DESFECHO</text>
+<text x="1146" y="514" font-family="Arial, sans-serif" font-size="21" font-weight="700" letter-spacing="0" fill="#193449">Inscrição e participação no ENEM</text>
+<text x="1146" y="539" font-family="Arial, sans-serif" font-size="18" font-weight="400" letter-spacing="0" fill="#3e5767">Inscritos concluintes (em log),</text>
+<text x="1146" y="562" font-family="Arial, sans-serif" font-size="18" font-weight="400" letter-spacing="0" fill="#3e5767">taxas de presença, retenção e</text>
+<text x="1146" y="585" font-family="Arial, sans-serif" font-size="18" font-weight="400" letter-spacing="0" fill="#3e5767">situação da redação.</text>
+</g>
+<g id="no-local">
+<rect x="582" y="815" width="336" height="119" rx="16" fill="#fbeae7" stroke="#cd7870" stroke-width="1.5"/>
+<rect x="601" y="833" width="4" height="13" rx="2" fill="#a7433e" stroke="none" stroke-width="1.5"/>
+<text x="612" y="845" font-family="Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="0.8" fill="#a7433e">COLISOR</text>
+<text x="601" y="877" font-family="Arial, sans-serif" font-size="23" font-weight="700" letter-spacing="0" fill="#193449">Município de aplicação</text>
+<text x="601" y="902" font-family="Arial, sans-serif" font-size="18" font-weight="400" letter-spacing="0" fill="#3e5767">do ENEM</text>
+</g>
+<path d="M58 974 h27" stroke="#728896" stroke-width="3" marker-end="url(#p-previa)"/>
+<text x="96" y="980" font-family="Arial, sans-serif" font-size="17" font-weight="400" letter-spacing="0" fill="#506775">Influência pré-tratamento</text>
+<path d="M372 974 h27" stroke="#177e87" stroke-width="3" marker-end="url(#p-programa)"/>
+<text x="410" y="980" font-family="Arial, sans-serif" font-size="17" font-weight="400" letter-spacing="0" fill="#506775">Caminho causal do programa</text>
+<path d="M720 974 h27" stroke="#bd534b" stroke-width="3" marker-end="url(#p-selecao)"/>
+<text x="758" y="980" font-family="Arial, sans-serif" font-size="17" font-weight="400" letter-spacing="0" fill="#506775">Caminho para o colisor</text>
+<text x="1370" y="980" font-family="Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="1.2" fill="#627b87">FIGURA 01  /  DAG</text>
 </svg>

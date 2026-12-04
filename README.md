@@ -23,7 +23,7 @@ No ENEM 2024, primeira edição com o Incentivo-Enem, o número de concluintes d
 
 ## Diagrama causal (DAG)
 
-![Hipóteses causais do Pé-de-Meia e do ENEM em três painéis](figuras/dag-pe-de-meia.svg)
+![DAG do Pé-de-Meia e do ENEM com os confundidores, a dose, os mediadores, o desfecho e o colisor](figuras/dag-pe-de-meia.svg)
 
 [SVG editável](figuras/dag-pe-de-meia.svg) · [PNG em alta resolução](figuras/dag-pe-de-meia.png) · [Figura original da atividade](Atividade_DAG_Pe_de_Meia_DAG.png)
 
