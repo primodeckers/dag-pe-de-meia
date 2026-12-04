@@ -18,58 +18,46 @@ Programa Pé-de-Meia (Lei nº 14.818/2024, regulamentada pelo Decreto nº 11.901
 
 Elegíveis (Decreto, art. 3º, caput): estudantes de baixa renda, regularmente matriculados no ensino médio das redes públicas, com idade entre 14 e 24 anos, em famílias inscritas no CadÚnico.
 
-Incentivo-Enem (art. 4o, IV e § 5º): R$ 200,00 no total, concedido uma única vez ao estudante matriculado no 3º ano, com participação comprovada no Enem e certificado de conclusão do ensino médio.
+Incentivo-Enem (art. 4º, IV e § 5º): R$ 200,00 no total, concedido uma única vez ao estudante matriculado no 3º ano, com participação comprovada no Enem e certificado de conclusão do ensino médio.
 
 Pergunta do projeto: no ENEM 2024, primeira edição com o Incentivo-Enem, o número de concluintes do ensino médio inscritos cresceu mais nas regiões mais expostas ao Pé-de-Meia do que o número de inscritos não elegíveis (egressos) das mesmas regiões?
 
-Tratamento: exposição ao programa, medida pela dose (famílias do Bolsa Família em dez/2023 ÷ domicílios do Censo 2022). Desfecho: inscrição e participação no ENEM. Unidade de análise: Região Geográfica Imediata × grupo de inscritos (concluintes, egressos, cursando) × ano, de 2017 a 2025, sem 2020 e 2021, com 2024 como ano pós principal. O desenho principal é de diferença tripla (concluintes contra egressos na mesma região e ano).
+Tratamento: exposição ao programa, medida pela dose (famílias do Bolsa Família em dez/2023 ÷ domicílios do Censo 2022). O desfecho deste DAG é o número de concluintes inscritos no ENEM em 2024, em logaritmo, por Região Geográfica Imediata. Presença, retenção e redação são desfechos secundários do artigo e ficam fora deste diagrama. Unidade de análise: Região Geográfica Imediata × grupo de inscritos (concluintes, egressos, cursando) × ano, de 2017 a 2025, sem 2020 e 2021, com 2024 como ano pós principal. O desenho principal é de diferença tripla (concluintes contra egressos na mesma região e ano).
 
 ## 2. DAG
 
 ![DAG da inscrição de concluintes no ENEM em 2024, com faixas para condições pré-tratamento, caminhos causais e seleção](figuras/dag-inscricoes-faixas.svg)
 
-As faixas azul, verde e coral distinguem condições pré-tratamento, caminhos causais e seleção. Na figura revisada, o desfecho é a inscrição de concluintes. O contorno tracejado indica a hipótese de demanda local prévia pelo ENEM, que pode influenciar as inscrições e a escolha das sedes. A tabela abaixo e a seção 3 preservam a formulação da atividade original.
+As faixas azul, verde e coral distinguem condições pré-tratamento, caminhos causais e seleção. Na figura revisada, o desfecho é a inscrição de concluintes. O contorno tracejado indica a hipótese de demanda local prévia pelo ENEM, que pode influenciar as inscrições e a escolha das sedes. As setas representam hipóteses do exercício.
 
 [Baixar em PNG](figuras/dag-inscricoes-faixas.png) · [Consultar a figura original](Atividade_DAG_Pe_de_Meia_DAG.png)
 
 | Papel | Variável | Por que está nesse papel | Dado do projeto |
 | --- | --- | --- | --- |
-| Tratamento | Dose: famílias do Bolsa Família em dez/2023 ÷ domicílios | Mede a exposição de cada região ao programa; foi medida antes de ele existir. | `dose_municipio.csv` |
-| Desfecho | Inscrição e participação no ENEM | Principal: inscritos por situação de conclusão, em log. Secundários: presença integral, retenção entre os dias e redação em branco ou anulada. | `inscritos_conclusao_municipio_ano.csv`; `enem_municipio_ano.csv` |
-| Confundidor | Renda da população (estrutura socioeconômica) | A pobreza local determina a cobertura do Bolsa Família (a dose) e também o desfecho. A dose mede em parte pobreza. | Inscritos por faixa de renda declarada (`inscritos_conclusao_renda_municipio_ano.csv.gz`) |
-| Confundidor | Porte da região (população, domicílios) | Afeta a dose, o tamanho do desfecho e se o município aplica o ENEM. | `dose_municipio.csv` (população e domicílios de 2022) |
-| Confundidor | Região (UF e macrorregião) | Afeta a cobertura do Bolsa Família e a participação no ENEM. | `regioes_imediatas.csv`; UF em `enem_municipio_ano.csv` |
-| Controle (proxy) | Nível e tendência de Y antes de 2024 | Resulta dos confundidores e afeta o desfecho; não causa a dose. Entra como covariável porque aproxima o efeito dos confundidores sobre Y. | `enem_municipio_ano.csv`, 2017 a 2023 |
-| Mediadores | Beneficiários efetivos; permanência e matrículas; composição dos inscritos | Estão no caminho do programa até o desfecho: o incentivo muda quem permanece na escola e quem se inscreve. | `pe_de_meia_pagamentos_municipio.csv.gz`; `censo_escolar_matriculas_em_municipio.csv`; `composicao_inscritos_municipio.csv` |
-| Mediador | Isenção da taxa de inscrição do ENEM 2024 para participantes do Pé-de-Meia, mediante pedido | Reduz o custo de se inscrever por uma via diferente do Incentivo-Enem (R$ 200): decorre de a pessoa ser participante do programa, portanto da exposição, e afeta a inscrição. Outros grupos também tinham direito à isenção, independentemente do programa. | Sem variável nos dados do projeto; citada no texto do artigo (INEP, 2024), como um dos canais possíveis |
-| Colisor | Ser município de aplicação do ENEM | Depende do porte e da demanda pelo exame, que é o desfecho. | Municípios com aplicação em `enem_municipio_ano.csv` |
+| Tratamento | Exposição regional ao Pé-de-Meia (dose) | A razão entre famílias do Bolsa Família em dezembro de 2023 e domicílios do Censo 2022 aproxima o alcance potencial do programa em cada região. | `dose_municipio.csv` |
+| Desfecho | Número de concluintes inscritos no ENEM em 2024 | A contagem usa a situação de conclusão declarada na inscrição e é agregada por Região Imediata. | `inscritos_conclusao_municipio_ano.csv` |
+| Confundidor | Renda da população | A pobreza local influencia a cobertura do Bolsa Família e as condições de inscrição dos estudantes. | A renda declarada pelos inscritos é um indicador parcial da estrutura socioeconômica regional. |
+| Confundidor | Porte da região | A população e o número de domicílios se relacionam com a dose, com o número de possíveis concluintes e com a oferta de locais de prova. | População e domicílios de 2022 em `dose_municipio.csv`. |
+| Confundidor | Região (UF e macrorregião) | Diferenças territoriais podem influenciar tanto a cobertura do programa quanto as inscrições. | `regioes_imediatas.csv` e identificação da UF. |
+| Covariável pré-tratamento | Nível e tendência das inscrições antes de 2024 | O histórico reflete condições regionais e ajuda a caracterizar a trajetória das inscrições. O DAG não atribui a ele uma seta para a dose. | Contagens de inscritos por situação de conclusão nas edições anteriores. |
+| Mediadores | Alcance efetivo do programa, permanência e matrículas na etapa final | O programa pode favorecer a permanência até a etapa final, alterando o número de estudantes em condições de se inscrever. | Pagamentos do Pé-de-Meia e matrículas do Censo Escolar. |
+| Mediador | Isenção da taxa de inscrição | Se a participação no programa facilitar a obtenção da isenção, a redução do custo pode favorecer a inscrição. Outros grupos também podiam pedir isenção. | Mecanismo discutido no artigo, sem medida direta no projeto. |
+| Variável não observada | Demanda local prévia pelo ENEM | Supomos que o interesse local pelo exame, anterior à escolha das sedes, possa influenciar essa escolha e as inscrições posteriores. | Hipótese do exercício, sem medida direta. |
+| Colisor | Ser município de aplicação do ENEM | Nesse nó chegam duas setas, uma do porte e outra da demanda local prévia. | Os microdados identificam o município de aplicação. A regra de escolha das sedes não foi verificada. |
 
 ## 3. Variáveis a controlar e justificativa pelo DAG
 
-Controlar: renda da população, porte da região e região (UF). Cada uma abre um caminho de porta dos fundos entre a dose e o desfecho:
+Para estudar o **efeito total da exposição regional sobre as inscrições**, controlaríamos pela **renda da população**, pelo **porte da região** e pela **localização regional (UF)**. No DAG proposto, cada variável é uma causa comum da dose e do desfecho. Os três caminhos diretos de confundimento são:
 
-Dose ← Renda → Desfecho
+- Dose ← Renda → Inscrições
+- Dose ← Porte → Inscrições
+- Dose ← Região → Inscrições
 
-Dose ← Porte → Desfecho
+Ajustar pelos três fatores bloqueia também os caminhos que passam pelo histórico de inscrições. Esse histórico pode ajudar a examinar se concluintes e egressos já seguiam trajetórias diferentes antes de 2024. Pelo grafo, ele não é necessário para completar esse conjunto de ajuste. A justificativa vale sob as hipóteses do DAG. O artigo usa uma diferença tripla, com efeitos fixos, para fazer a comparação empírica.
 
-Dose ← Região → Desfecho
+**Deixaríamos os mediadores fora do ajuste.** O alcance efetivo do programa, a permanência, as matrículas na etapa final e a isenção da taxa são caminhos pelos quais a exposição pode influenciar a inscrição. Ajustar por eles bloquearia parte do efeito total que se deseja estudar.
 
-O nível e a tendência de Y antes de 2024 entram como covariáveis (escore de propensão e diferença em diferenças com dose). Como não causam a dose, não são confundidores por si; a ameaça que resta é a tendência diferencial entre concluintes e egressos correlacionada com a dose. Na diferença tripla, o que é comum aos dois grupos de uma região em um ano é absorvido pelos efeitos fixos de região × ano.
-
-| Conjunto de controles | Caminhos de fundo bloqueados? |
-| --- | --- |
-| Nenhum | Não |
-| Apenas renda | Não |
-| Renda e porte (sem região) | Não: resta Dose ← Região → Desfecho |
-| Renda, porte e região | Sim |
-| Os três mais nível e tendência pré-2024 de Y | Sim |
-| Renda e região, condicionando em município de aplicação (sem porte) | Não: o colisor abre Dose ← Porte → Município de aplicação ← Desfecho |
-
-### Não controlar
-
-Mediadores (beneficiários efetivos, permanência e matrículas, composição dos inscritos em 2024) e isenção da taxa de inscrição dos participantes do Pé-de-Meia. Eles transmitem o efeito do programa. Controlá-los removeria esse canal e estimaria só um efeito direto.
-
-Município de aplicação (colisor). Condicionar nele cria associação espúria entre porte e desfecho. O projeto reduz o risco restringindo a amostra a um painel balanceado de municípios que já aplicavam o ENEM antes de 2024 e agregando por Região Imediata, e controla o porte.
+**Também deixaríamos o município de aplicação fora do ajuste.** No trecho **Porte → Município de aplicação ← Demanda local prévia**, o município de aplicação é um colisor. Se analisássemos somente municípios-sede, poderíamos induzir uma associação entre porte e demanda prévia. Sem ajuste pelo porte, isso abriria o caminho **Dose ← Porte → Município de aplicação ← Demanda local prévia → Inscrições**. No artigo, agregar municípios em Regiões Imediatas atenua a diferença entre local de residência e local de prova. Essa agregação, por si só, não demonstra que a seleção das sedes esteja resolvida.
 
 ### Hipóteses e limites
 
@@ -87,6 +75,6 @@ O decreto não fixa o limite de renda de "baixa renda"; a definição usada nas 
 
 ## Declaração de uso de inteligência artificial
 
-Foi utilizada a ferramenta de inteligência artificial generativa Claude (Anthropic) na elaboração do texto desta atividade e como auxílio na análise, conforme a Política de Uso de IA na Pós-Graduação Stricto Sensu do IDP. A responsabilidade pelo conteúdo, pelas escolhas e pelas conclusões é do grupo.
+Foi utilizada a ferramenta de inteligência artificial generativa Claude (Anthropic) na elaboração do texto desta atividade e como auxílio na análise, conforme a Política de Uso de IA na Pós-Graduação Stricto Sensu do IDP. O Codex auxiliou na revisão do diagrama e na adequação deste Markdown à figura revisada. A responsabilidade pelo conteúdo, pelas escolhas e pelas conclusões é do grupo.
 
 Fontes: Decreto nº 11.901/2024; INEP/Agência Gov, Beneficiados do Pé-de-Meia podem fazer o Enem de graça (18/04/2024); repositório do grupo: github.com/pontealexandre/Artigo_Politicas_Publicas (pré-projeto, Seções 6 e 7, em docs/; dados em data/processed).
