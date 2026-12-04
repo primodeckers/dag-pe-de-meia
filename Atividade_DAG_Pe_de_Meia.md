@@ -26,9 +26,11 @@ Tratamento: exposição ao programa, medida pela dose (famílias do Bolsa Famíl
 
 ## 2. DAG
 
-![DAG original do projeto](Atividade_DAG_Pe_de_Meia_DAG.png)
+![DAG da inscrição de concluintes no ENEM em 2024, com faixas para condições pré-tratamento, caminhos causais e seleção](figuras/dag-inscricoes-faixas.svg)
 
-Azul: caminhos causais do programa. Cinza: caminhos de fundo, bloqueados pelos controles. Vermelho: setas que chegam ao colisor.
+As faixas azul, verde e coral distinguem condições pré-tratamento, caminhos causais e seleção. Na figura revisada, o desfecho é a inscrição de concluintes. O contorno tracejado indica a hipótese de demanda local prévia pelo ENEM, que pode influenciar as inscrições e a escolha das sedes. A tabela abaixo e a seção 3 preservam a formulação da atividade original.
+
+[Baixar em PNG](figuras/dag-inscricoes-faixas.png) · [Consultar a figura original](Atividade_DAG_Pe_de_Meia_DAG.png)
 
 | Papel | Variável | Por que está nesse papel | Dado do projeto |
 | --- | --- | --- | --- |
